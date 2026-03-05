@@ -17,9 +17,14 @@ background-color: yellow;
 
 }
 
+
+.red {
+    background-color: rgb(255, 0, 0);
+padding-right: 300px;
+
+}
+
 .flex {
 display: flex;
 
 }
-
-
